@@ -22,6 +22,7 @@ Nice presentation by the [Network Startup Resource Center](https://nsrc.org/abou
 
 ## Fun Fact
 [From the history of Nagios](https://www.nagios.org/about/history/)
+
 2002
 
 Due to trademark issues with the name “NetSaint” that could have a long term impact, Ethan Galstad (creator) decides to rename the project to “Nagios”, which was a recursive acronym for “Nagios Ain’t Gonna Insist On Sainthood”. 
