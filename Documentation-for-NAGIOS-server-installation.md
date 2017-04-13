@@ -19,23 +19,23 @@ Nice presentation by the [Network Startup Resource Center](https://nsrc.org/abou
 
 ## A list of configuration files and their locations
 
-### Located in /etc/nagios3/
+#### Located in /etc/nagios3/
 
-cgi.cfg Controls the web interface and security options.
-commands.cfg The commands that Nagios uses for notifications.
-nagios.cfg Main configuration file.
-conf.d/* All other configuration goeshere!
+**cgi.cfg** Controls the web interface and security options.
+**commands.cfg** The commands that Nagios uses for notifications.
+**nagios.cfg** Main configuration file.
+conf.d/*     All other configuration goes here!
 
-### Under conf.d/*
-contacts_nagios2.cfg users and groups
-extinfo_nagios2.cfg make your UI pretty
-generic-host_nagios2.cfg default host template‏
-generic-service_nagios2.cfg default service template
-host-gateway_nagios3.cfg host at default gw definition
-hostgroups_nagios2.cfg groups of nodes
-localhost_nagios2.cfg definition of nagios host
-services_nagios2.cfg what services to check
-timeperiods_nagios2.cfg when to check who to notify 
+#### Under conf.d/*
+**contacts_nagios2.cfg** users and groups
+**extinfo_nagios2.cfg** make your UI pretty
+**generic-host_nagios2.cfg** default host template‏
+**generic-service_nagios2.cfg** default service template
+**host-gateway_nagios3.cfg** host at default gw definition
+**hostgroups_nagios2.cfg** groups of nodes
+**localhost_nagios2.cfg** definition of nagios host
+**services_nagios2.cfg** what services to check
+**timeperiods_nagios2.cfg** when to check who to notify 
 
 ## Fun Fact
 [From the history of Nagios:](https://www.nagios.org/about/history/)
