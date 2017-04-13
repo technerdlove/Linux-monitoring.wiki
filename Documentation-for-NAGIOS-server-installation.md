@@ -21,7 +21,7 @@ Nice presentation by the [Network Startup Resource Center](https://nsrc.org/abou
 
 
 ## Fun Fact
-[From the history of Nagios](https://www.nagios.org/about/history/)
+[From the history of Nagios:](https://www.nagios.org/about/history/)
 
 2002
 
