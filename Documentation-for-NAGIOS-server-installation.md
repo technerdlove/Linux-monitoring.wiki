@@ -9,8 +9,13 @@
 * systemctl start httpd
 * yum install nrpe
 * yum install nagios-plugins-all
-* htpasswd -c /etc/nagios/passwd nagiosadmin
+* htpasswd -c /etc/nagios/passwd nagiosadmin  
+  
+###(The following links to an external site.)
+*[https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/monitoring-publicservices.html](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/monitoring-publicservices.html)
 
+#### (verify)
+*/usr/sbin/nagios -v /etc/nagios/nagios.cfg
 
 ## Further resources
 
