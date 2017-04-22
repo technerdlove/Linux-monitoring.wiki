@@ -47,4 +47,13 @@ conf.d/*     All other configuration goes here!
 
 2002
 
-Due to trademark issues with the name “NetSaint” that could have a long term impact, Ethan Galstad (creator) decides to rename the project to “Nagios”, which was a recursive acronym for “Nagios Ain’t Gonna Insist On Sainthood”. 
+Due to trademark issues with the name “NetSaint” that could have a long term impact, Ethan Galstad (creator) decides to rename the project to “Nagios”, which was a recursive acronym for “Nagios Ain’t Gonna Insist On Sainthood”.  
+
+##  What is Nagios?  
+
+Nagios actively monitors the availability of devices and services.  
+
+It's possibly the most used open source network monitoring software.  
+* Has a web interface.  
+* Uses CGIs written in C for faster response and scalability.  
+* Can support up to thousands of devices and services.   
