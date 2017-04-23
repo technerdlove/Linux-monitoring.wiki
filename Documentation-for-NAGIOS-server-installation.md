@@ -1,14 +1,14 @@
 ## Step by step commands and configuration instructions for the Nagios server
-(You must be root, so sudo su or however you want to ascend to root status)
-* yum install nagios
+(You must be root, so sudo su or add "sudo" in front of every command below to ascend to root status)
+* yum -y install nagios
 * systemctl enable nagios
 * systemctl start nagios
 * setenforce 0
-* yum install httpd
+* yum -y install httpd
 * systemctl enable httpd
 * systemctl start httpd
-* yum install nrpe
-* yum install nagios-plugins-all
+* yum -y install nrpe
+* yum -y install nagios-plugins-all
 * htpasswd -c /etc/nagios/passwd nagiosadmin  
 * (if you used "sudo su" to ascend to root, here is where you enter the command "exit" to get out of sudo su.)
   
