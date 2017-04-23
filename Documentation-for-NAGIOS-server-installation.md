@@ -10,6 +10,7 @@
 * yum install nrpe
 * yum install nagios-plugins-all
 * htpasswd -c /etc/nagios/passwd nagiosadmin  
+* (if you used "sudo su" to ascend to root, here is where you enter the command "exit" to get out of sudo su.)
   
 #### (The following links to an external site.)
 [https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/monitoring-publicservices.html](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/monitoring-publicservices.html)
