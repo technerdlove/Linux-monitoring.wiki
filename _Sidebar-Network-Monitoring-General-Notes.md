@@ -1,7 +1,7 @@
 # Network Monitoring Tools  
 Measures the following:
 * Availability  
-** Nagios
+- Nagios
 * Reliability
 * Performance  
 
