@@ -64,8 +64,7 @@ It's possibly the most used open source network monitoring software.
 
 ### Features  
 
-#### Configuration done in text files, based on
-templates.
+#### Configuration done in text files, based on templates.
 * Nagios reads its configuration from a directory. You determine how to divide your configuration files.
 *  Uses parallel checking and forking for scalability.  
 
