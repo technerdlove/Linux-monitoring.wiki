@@ -57,3 +57,7 @@ It's possibly the most used open source network monitoring software.
 * Has a web interface.  
 * Uses CGIs written in C for faster response and scalability.  
 * Can support up to thousands of devices and services.   
+
+### Plugins are used to verify services and devices:
+* Nagios architecture is simple enough that writing new plugins is fairly easy in the language of your choice.
+* There are many, many plugins available (thousands). 
