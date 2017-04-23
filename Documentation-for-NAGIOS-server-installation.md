@@ -62,7 +62,13 @@ It's possibly the most used open source network monitoring software.
 * Nagios architecture is simple enough that writing new plugins is fairly easy in the language of your choice.
 * There are many, many plugins available (thousands). 
 
-### Features
+### Features  
+
+#### Configuration done in text files, based on
+templates.
+* Nagios reads its configuration from a directory. You determine how to divide your configuration files.
+*  Uses parallel checking and forking for scalability.  
+
 #### Utilizes topology to determine dependencies._   
 Differentiates between what is down vs. what is unreachable. Avoids running unnecessary checks and sending redundant alarms  
 #### Allows you to define how to send notifications based on combinations of:   
