@@ -39,9 +39,9 @@ List of configuration files options from Nagios documentation:
 
 **cgi.cfg**   Controls the web interface and security options.     
 **nagios.cfg**   Main configuration file.    
-**conf.d/***     All other configuration goes here! 
-**objects/***    All the elements that are involved in the monitoring and notification logic  
-**private/***    Contains optional resource file that contains $USERx$ macro definitions.  
+**conf.d/***     All other configuration goes here!   
+**objects/***    All the elements that are involved in the monitoring and notification logic    
+**private/***    Contains optional resource file that contains $USERx$ macro definitions.    
 
 ### Under conf.d/*  
 **contacts_nagios2.cfg**   users and groups  
@@ -56,18 +56,18 @@ List of configuration files options from Nagios documentation:
 
 ### Located in /etc/nagios/objects  
 
-**commands.cfg**   the commands that Nagios uses for notifications, host and service checks, event handlers, and more.  
-**contacts.cfg**   people involved in the notification process
-**localhost.cfg**  definitions for monitoring the local host. Services, Service Groups, Hosts, Host Groups, Contacts, Contact Groups, Time Periods
-**printer.cfg**    monitor a new printer
-**switch.cfg**     monitor the status of network switches and routers
-**templates.cfg**  this file contains the Contact, Host, Services definitions as templates and reference only.
-**timeperiods.cfg** when to send notifications
-**windows.cfg**    for windows machines
+**commands.cfg**   the commands that Nagios uses for notifications, host and service checks, event handlers, and more.    
+**contacts.cfg**   people involved in the notification process  
+**localhost.cfg**  definitions for monitoring the local host. Services, Service Groups, Hosts, Host Groups, Contacts, Contact Groups, Time Periods  
+**printer.cfg**    monitor a new printer  
+**switch.cfg**     monitor the status of network switches and routers  
+**templates.cfg**  this file contains the Contact, Host, Services definitions as templates and reference only.  
+**timeperiods.cfg** when to send notifications  
+**windows.cfg**    for windows machines  
 
 
 ### Located in /etc/nagios/private
-**resource.cfg**   Optional resource file that contains $USERx$ macro definitions. 
+**resource.cfg**   Optional resource file that contains $USERx$ macro definitions.   
  
 
 ## Fun Fact
