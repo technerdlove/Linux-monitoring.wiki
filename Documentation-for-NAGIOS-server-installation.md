@@ -20,17 +20,28 @@
 
 ## Further resources
 
+Redhat default Nagios configuration documention: [https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux_OpenStack_Platform/3/html/Getting_Started_Guide/ch08s02.html](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux_OpenStack_Platform/3/html/Getting_Started_Guide/ch08s02.html)
+
 Nice presentation by the [Network Startup Resource Center](https://nsrc.org/about) from 2012, good for big picture overview of Nagios:
 [https://nsrc.org/workshops/2012/apricot-nmm/materials/nagios.pdf](https://nsrc.org/workshops/2012/apricot-nmm/materials/nagios.pdf)
 
+Nagios objects overview documentation : [https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/3/en/configobject.html](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/3/en/configobject.html)
+
+Explanation of configuration files in objects directory: [http://www.sfentona.net/?p=2009](http://www.sfentona.net/?p=2009)
+
+List of configuration files options from Nagios documentation:
+[https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/3/en/configmain.html](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/3/en/configmain.html)
+
+
 ## A list of configuration files and their locations
 
-### Located in /etc/nagios3/
+### Located in /etc/nagios/
 
-**cgi.cfg**   Controls the web interface and security options.  
-**commands.cfg**   The commands that Nagios uses for notifications.  
+**cgi.cfg**   Controls the web interface and security options.   
 **nagios.cfg**   Main configuration file.  
-conf.d/*     All other configuration goes here!  
+conf.d/*     All other configuration goes here! 
+objects/*    All the elements that are involved in the monitoring and notification logic
+private/*    Contains optional resource file that contains $USERx$ macro definitions.
 
 ### Under conf.d/*  
 **contacts_nagios2.cfg**   users and groups  
@@ -41,7 +52,23 @@ conf.d/*     All other configuration goes here!
 **hostgroups_nagios2.cfg**   groups of nodes  
 **localhost_nagios2.cfg**   definition of nagios host  
 **services_nagios2.cfg**   what services to check  
-**timeperiods_nagios2.cfg**   when to check who to notify   
+**timeperiods_nagios2.cfg**   when to check who to notify  
+
+### Located in /etc/nagios/objects  
+
+**commands.cfg**   the commands that Nagios uses for notifications, host and service checks, event handlers, and more.  
+**contacts.cfg**   people involved in the notification process
+**localhost.cfg**  definitions for monitoring the local host. Services, Service Groups, Hosts, Host Groups, Contacts, Contact Groups, Time Periods
+**printer.cfg**    monitor a new printer
+**switch.cfg**     monitor the status of network switches and routers
+**templates.cfg**  this file contains the Contact, Host, Services definitions as templates and reference only.
+**timeperiods.cfg** when to send notifications
+**windows.cfg**    for windows machines
+
+
+### Located in /etc/nagios/private
+**resource.cfg**   Optional resource file that contains $USERx$ macro definitions. 
+ 
 
 ## Fun Fact
 [From the history of Nagios:](https://www.nagios.org/about/history/)
