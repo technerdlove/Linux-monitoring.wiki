@@ -37,11 +37,11 @@ List of configuration files options from Nagios documentation:
 
 ### Located in /etc/nagios/
 
-**cgi.cfg**   Controls the web interface and security options.   
-**nagios.cfg**   Main configuration file.  
-conf.d/*     All other configuration goes here! 
-objects/*    All the elements that are involved in the monitoring and notification logic
-private/*    Contains optional resource file that contains $USERx$ macro definitions.
+**cgi.cfg**   Controls the web interface and security options.     
+**nagios.cfg**   Main configuration file.    
+**conf.d/***     All other configuration goes here! 
+**objects/***    All the elements that are involved in the monitoring and notification logic  
+**private/***    Contains optional resource file that contains $USERx$ macro definitions.  
 
 ### Under conf.d/*  
 **contacts_nagios2.cfg**   users and groups  
